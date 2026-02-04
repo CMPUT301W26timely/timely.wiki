@@ -1,6 +1,5 @@
 Meeting one Feb 4, 2026
 
-Name
 ## 1. What have you done?
 **Devon:** Nothing \
 **Karanveer:** Added ccid to team.txt doc for part 1 repository
