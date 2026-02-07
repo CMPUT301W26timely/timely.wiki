@@ -1,14 +1,17 @@
-Meeting one Feb 4, 2026
+## Meeting one Feb 4, 2026
 
-## 1. What have you done?
+### 1. What have you done?
 **Devon:** Nothing \
 **Karanveer:** Added ccid to team.txt doc for part 1 repository \
-**Eshaan:** Just finished Project-Part-0
-## 2. What are you working on?
+**Eshaan:** Just finished Project-Part-0 \
+**Nolan:** Worked on Project 1
+### 2. What are you working on?
 **Devon:** Not sure \
 **Karanveer:** Deliverables 1 & 2 for project part 2 \
-**Eshaan:** Will be working on Project-Part-2 deliverables 
-## 3. What's blocking you?
+**Eshaan:** Will be working on Project-Part-2 deliverables \
+**Nolan:**: Working on Project part 2
+### 3. What's blocking you?
 **Devon:** Everything \
 **Karanveer:** We need to distribute work among ourselves first \
 **Eshaan:** We need to distribute the work on Project-Part-2 among ourselves first
+**Nolan:** Organizing ourselves for Project-Part-2
