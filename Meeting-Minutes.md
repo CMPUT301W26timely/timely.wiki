@@ -11,10 +11,10 @@
 **Karanveer:** Deliverables 1 & 2 for project part 2 \
 **Eshaan:** Will be working on Project-Part-2 deliverables \
 **Nolan:**: Working on Project part 2 \
-**Sawyer:** Working on the deliverables for project part 2 \
+**Sawyer:** Working on the deliverables for project part 2 
 ### 3. What's blocking you?
 **Devon:** Everything \
 **Karanveer:** We need to distribute work among ourselves first \
-**Eshaan:** We need to distribute the work on Project-Part-2 among ourselves first
+**Eshaan:** We need to distribute the work on Project-Part-2 among ourselves first \
 **Nolan:** Organizing ourselves for Project-Part-2 
 **Sawyer:** distributing work 
