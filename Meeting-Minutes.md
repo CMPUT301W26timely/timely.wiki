@@ -7,6 +7,7 @@
 **Nolan:** Worked on Project 1 \
 **Sawyer** Nothing \
 **Chetan**: Nothing
+**Andy**: Added ccid for team repo
 ### 2. What are you working on?
 **Devon:** Not sure \
 **Karanveer:** Deliverables 1 & 2 for project part 2 \
@@ -14,6 +15,7 @@
 **Nolan:**: Working on Project part 2 \
 **Sawyer:** Working on the deliverables for project part 2 \
 **Chetan**: Working on deliverables for project part 2 
+**Andy**:Working on deliverable part 2
 ### 3. What's blocking you?
 **Devon:** Everything \
 **Karanveer:** We need to distribute work among ourselves first \
@@ -21,3 +23,4 @@
 **Nolan:** Organizing ourselves for Project-Part-2 \
 **Sawyer:** distributing work \
 **Chetan**: Division of tasks
+**Andy**: work division
