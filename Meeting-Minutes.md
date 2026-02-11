@@ -27,8 +27,8 @@
 
 ## Meeting Two Feb 10, 2026
 ### 1. What have you done?
-**Karanveer:** Nothing.\
+**Karanveer:** Nothing \
 ### 2. What are you working on?
-**Karanveer:** Deliverable 2: User Interface Mockups and Storyboard Sequences.\
+**Karanveer:** Deliverable 2: User Interface Mockups and Storyboard Sequences \
 ### 3. What's blocking you?
-**Karanveer:** Finding a time to meet to discuss the project workflow with other who are also working on deliverable 2.\
+**Karanveer:** Finding a time to meet to discuss the project workflow with other who are also working on deliverable 2 \
