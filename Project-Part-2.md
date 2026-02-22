@@ -1,9 +1,9 @@
 ## Product Backlog
 https://github.com/CMPUT301W26timely/timely/blob/main/doc/Product_Backlog.xlsx
-## Mockup
 ## UI Mockups & Storyboard
 
-### App Architecture & Navigation
+<img width="1208" height="15516" alt="_C__Users_Krishna_Downloads_UI_Mockups_Storyboard%20(1) html" src="https://github.com/user-attachments/assets/c965c1a5-2def-4e18-9459-ae08f590d4f5" />
+App Architecture & Navigation
 ![Architecture Diagram](uploads/xxx/architecture.png)
 
 ### Entrant Screens
