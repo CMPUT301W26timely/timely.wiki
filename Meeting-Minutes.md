@@ -28,7 +28,7 @@
 ## Meeting Two Feb 10, 2026
 ### 1. What have you done?
 **Karanveer:** Nothing \
-**Eshaan:** Planning for Project Part-2 
+**Eshaan:** Planning for Project Part-2 \
 **Sawyer:** distributing work for part 2 
 ### 2. What are you working on?
 **Karanveer:** Deliverable 2: User Interface Mockups and Storyboard Sequences \
