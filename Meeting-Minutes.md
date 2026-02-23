@@ -40,4 +40,4 @@
 **Karanveer:** Finding a time to meet to discuss the project workflow with other who are also working on deliverable 2 \
 **Eshaan:** Nothing, all is clear \
 **Sawyer:** Nothing \
-**Nolan:** Nothing \
+**Nolan:** Nothing
