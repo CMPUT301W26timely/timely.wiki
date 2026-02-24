@@ -17,3 +17,6 @@
 
 ### Sprint Planning
 ![Sprint Planning](images/Backlog_Sprint_Planning.png)
+
+## UI Mockup
+
