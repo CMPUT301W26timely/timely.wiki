@@ -21,4 +21,4 @@
 ## UI Mockups 
 
 ### Entrant Mockup
-<img width="1600" height="3672" alt="Entrant Screens — UI Mockups" src="https://github.com/user-attachments/assets/f1755a78-46d5-492c-82fa-ced622cd90b5" />
+<img width="1400" height="2672" alt="Entrant Screens — UI Mockups" src="https://github.com/user-attachments/assets/f1755a78-46d5-492c-82fa-ced622cd90b5" />
