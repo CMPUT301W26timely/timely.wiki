@@ -19,7 +19,7 @@
 <img width="331" height="201" alt="LotteryService_CRC" src="https://github.com/user-attachments/assets/be4cb402-e1fd-43e6-85a8-3c8a040f24a9" />
 
 
-#### Map
+### Map
 <img width="331" height="201" alt="Map_CRC" src="https://github.com/user-attachments/assets/819829b1-5b47-40c6-b7be-f44d99a7eb75" />
 
 
