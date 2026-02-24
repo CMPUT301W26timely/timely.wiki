@@ -7,7 +7,6 @@
 <img width="824" height="817" alt="Screenshot 2026-
 <img width="822" height="805" alt="Screenshot 2026-02-24 at 4 47 12 PM" src="https://github.com/user-attachments/assets/79929c33-7114-481a-8be0-a535cfa5ef32" />
 02-24 at 4 47 02 PM" src="https://github.com/user-attachments/assets/5ae65687-4689-47a6-b510-3c3989fc1756" />
-
 <img width="605" height="803" alt="Screenshot 2026-02-24 at 4 43 41
 <img width="818" height="704" alt="Screenshot 2026-02-24 at 4 46 44 PM" src="https://github.com/user-attachments/assets/d5a73e98-011b-4294-8119-3035c941df70" />
  PM" sr
