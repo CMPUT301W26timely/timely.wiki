@@ -17,11 +17,3 @@
 
 ### Sprint Planning
 ![Sprint Planning](images/Backlog_Sprint_Planning.png)
-
-## UI Mockups 
-
-### Entrant Mockup
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/f1755a78-46d5-492c-82fa-ced622cd90b5" width="900"/>
-</p>
-
