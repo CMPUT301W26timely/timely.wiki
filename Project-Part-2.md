@@ -18,4 +18,4 @@
 ### Sprint Planning
 ![Sprint Planning](images/Backlog_Sprint_Planning.png)
 
-** UI Mockups **
+## UI Mockups 
