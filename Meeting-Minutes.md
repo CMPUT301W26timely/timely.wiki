@@ -30,14 +30,14 @@
 **Karanveer:** Nothing \
 **Eshaan:** Planning for Project Part-2 \
 **Sawyer:** distributing work for part 2 \
-**Nolan:** Planning for project 2\
+**Nolan:** Planning for project 2 \
 **Andy**: Start working on project 2
 ### 2. What are you working on?
 **Karanveer:** Deliverable 2: User Interface Mockups and Storyboard Sequences \
 **Eshaan:** Deliverable 1: Product Backlog \
 **Sawyer:** Deliverable 2: CRC cards \
 **Nolan:** Deliverable 2: CRC cards \
-**Andy**: Storyboard/UI mockup
+**Andy**: Storyboard andUI mockup
 ### 3. What's blocking you?
 **Karanveer:** Finding a time to meet to discuss the project workflow with other who are also working on deliverable 2 \
 **Eshaan:** Nothing, all is clear \
