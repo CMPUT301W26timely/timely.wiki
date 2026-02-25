@@ -49,6 +49,6 @@
 ### 1. What have you done?
 **Karanveer:** UI Mockups for Admin workflow \
 ### 2. What are you working on?
-**Karanveer:** Don't know yet
+**Karanveer:** Don't know yet \
 ### 3. What's blocking you?
-**Karanveer:** Need to discuss how we will split up Project Part 3 deliverables
+**Karanveer:** Need to discuss how we will split up Project Part 3 deliverables \
