@@ -44,3 +44,11 @@
 **Sawyer:** Nothing \
 **Nolan:** Nothing \
 **Andy**: All clear
+
+## Meeting one Feb 24, 2026
+### 1. What have you done?
+**Karanveer:** UI Mockups for Admin workflow \
+### 2. What are you working on?
+**Karanveer:**
+### 3. What's blocking you?
+**Karanveer:**
