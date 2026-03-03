@@ -49,9 +49,12 @@
 ### 1. What have you done?
 **Karanveer:** UI Mockups for Admin workflow \
 **Nolan:** CRC cards \
+**Andy:** UI Mockups for Admin workflow \
 ### 2. What are you working on?
 **Karanveer:** Don't know yet \
 **Nolan:** Adding git issues \
+**Andy:** Project 3 deliverable \
 ### 3. What's blocking you?
 **Karanveer:** Need to discuss how we will split up Project Part 3 deliverables \
 **Nolan:** Figuring out the division of work for pt3 \
+**Andy:** divison of Project 3 deliverable works \
