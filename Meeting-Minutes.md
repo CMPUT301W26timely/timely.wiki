@@ -45,16 +45,19 @@
 **Nolan:** Nothing \
 **Andy**: All clear
 
-## Meeting one Feb 24, 2026
+## Meeting three Feb 24, 2026
 ### 1. What have you done?
 **Karanveer:** UI Mockups for Admin workflow \
 **Nolan:** CRC cards \
 **Andy:** UI Mockups for Admin workflow \
+**Sawyer** CRC cards \
 ### 2. What are you working on?
 **Karanveer:** Don't know yet \
 **Nolan:** Adding git issues \
 **Andy:** Project 3 deliverable \
+**Sawyer:** Distributing work for project part 3 \
 ### 3. What's blocking you?
 **Karanveer:** Need to discuss how we will split up Project Part 3 deliverables \
 **Nolan:** Figuring out the division of work for pt3 \
 **Andy:** divison of Project 3 deliverable works \
+**Sawyer:** dividing the work \
