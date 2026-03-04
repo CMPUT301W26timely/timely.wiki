@@ -49,7 +49,7 @@
 ### 1. What have you done?
 **Karanveer:** UI Mockups for Admin workflow \
 **Nolan:** CRC cards \
-**Andy:** UI Mockups for Admin workflow \
+**Andy:** UI Mockups for User workflow \
 **Sawyer** CRC cards \
 ### 2. What are you going to do?
 **Karanveer:** Don't know yet \
