@@ -31,19 +31,24 @@
 **Eshaan:** Planning for Project Part-2 \
 **Sawyer:** distributing work for part 2 \
 **Nolan:** Planning for project 2 \
-**Andy**: Start working on project 2
+**Andy**: Start working on project 2 \
+**Chetan:** Nothing 
+
 ### 2. What are you going to do?
 **Karanveer:** Deliverable 2: User Interface Mockups and Storyboard Sequences \
 **Eshaan:** Deliverable 1: Product Backlog \
 **Sawyer:** Deliverable 2: CRC cards \
 **Nolan:** Deliverable 2: CRC cards \
-**Andy**: Storyboard andUI mockup
+**Andy**: Storyboard andUI mockup \
+**Chetan:** Storyboard and UI mockup (Organizer)
+
 ### 3. What's blocking you?
 **Karanveer:** Finding a time to meet to discuss the project workflow with other who are also working on deliverable 2 \
 **Eshaan:** Nothing, all is clear \
 **Sawyer:** Nothing \
 **Nolan:** Nothing \
-**Andy**: All clear
+**Andy**: All clear \
+**Chetan:** Nothing
 
 ## Meeting three Feb 24, 2026
 ### 1. What have you done?
@@ -51,13 +56,18 @@
 **Nolan:** CRC cards \
 **Andy:** UI Mockups for User workflow \
 **Sawyer** CRC cards \
+**Chetan:** UI Mockups and User Flow
+
 ### 2. What are you going to do?
 **Karanveer:** Don't know yet \
 **Nolan:** Adding git issues \
 **Andy:** Project 3 deliverable \
 **Sawyer:** Distributing work for project part 3 \
+**Chetan:** Selecting user stories to complete
+
 ### 3. What's blocking you?
 **Karanveer:** Need to discuss how we will split up Project Part 3 deliverables \
 **Nolan:** Figuring out the division of work for pt3 \
 **Andy:** divison of Project 3 deliverable works \
 **Sawyer:** dividing the work \
+**Chetan:** Division of work
