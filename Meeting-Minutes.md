@@ -74,11 +74,11 @@
 
 ## Meeting four Mar 03, 2026
 ### 1. What have you done?
-**Karanveer:** Worked on US 01.01.01 \
+**Karanveer:** Nothing \
 ### 2. What are you going to do?
-**Karanveer:** Work on US 01.01.01, US 01.01.02, US 01.05.02, US 01.05.03 \
+**Karanveer:** Work on US 01.01.01: Join waiting list for events, US 01.01.02: Leave waiting list for events, US 01.05.02: Accept invitation to participate, US 01.05.03: Decline invitation to participate \
 ### 3. What's blocking you?
-**Karanveer:** \
+**Karanveer:** Events still need to be created \
 
 ## Meeting four Mar 10, 2026
 ### 1. What have you done?
