@@ -71,3 +71,16 @@
 **Andy:** divison of Project 3 deliverable works \
 **Sawyer:** dividing the work \
 **Chetan:** Division of work
+
+## Meeting four Mar 03, 2026
+### 1. What have you done?
+**Karanveer:** Worked on US 01.01.01 \
+### 2. What are you going to do?
+**Karanveer:** Work on US 01.01.01, US 01.01.02, US 01.05.02, US 01.05.03 \
+### 3. What's blocking you?
+**Karanveer:** \
+
+## Meeting four Mar 10, 2026
+### 1. What have you done?
+### 2. What are you going to do?
+### 3. What's blocking you?
