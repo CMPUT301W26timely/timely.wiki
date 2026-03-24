@@ -76,24 +76,30 @@
 ### 1. What have you done?
 **Karanveer:** Nothing \
 **Sawyer:** picked issues to work on, created Android Studio project for the repo \
-**Andy:** picked the issues to work on
+**Andy:** picked the issues to work on \
+**Nolan:** Picked out issues
 ### 2. What are you going to do?
 **Karanveer:** Work on US 01.01.01: Join waiting list for events, US 01.01.02: Leave waiting list for events, US 01.05.02: Accept invitation to participate, US 01.05.03: Decline invitation to participate \
 **Sawyer:** US 02.04.02 - Update event poster, US 02.04.01 - Upload event poster, US 01.06.02 - Sign up for event by QR code, US 01.06.01 - View event details via QR code \
-**Andy:** US 01.02.01 – Provide personal information (name, email, phone), US 01.02.02 – Update profile information, US 01.01.03 – Browse events, US 01.04.01 – Notification when chosen (won lottery), US 01.04.02 – Notification when not chosen (lost lottery)
+**Andy:** US 01.02.01 – Provide personal information (name, email, phone), US 01.02.02 – Update profile information, US 01.01.03 – Browse events, US 01.04.01 – Notification when chosen (won lottery), US 01.04.02 – Notification when not chosen (lost lottery) \
+**Nolan:** US 02.06.03, US 02.05.01 \
 ### 3. What's blocking you?
 **Karanveer:** Events still need to be created \
 **Sawyer:** Nothing \
 **Andy:** Nothing \
+**Nolan:** Nothing \
 
 
 ## Meeting four Mar 10, 2026
 ### 1. What have you done?
 **Sawyer:** US 02.04.01 - Upload event poster \
-**Andy:** US 01.02.01 – Provide personal information (name, email, phone), US 01.02.02 – Update profile information, US 01.01.03 – Browse events
+**Andy:** US 01.02.01 – Provide personal information (name, email, phone), US 01.02.02 – Update profile information, US 01.01.03 – Browse events \
+**Nolan:** Created Screens for US 02.06.03 \
 ### 2. What are you going to do?
 **Sawyer:** US 02.04.02 - Update event poster, US 02.04.01, US 01.06.02 - Sign up for event by QR code, US 01.06.01 - View event details via QR code \
-**Andy:** US 01.04.01 – Notification when chosen (won lottery), US 01.04.02 – Notification when not chosen (lost lottery)
+**Andy:** US 01.04.01 – Notification when chosen (won lottery), US 01.04.02 – Notification when not chosen (lost lottery) \
+**Nolan:** UML Diagram
 ### 3. What's blocking you?
 **Sawyer:** lack of event browsing functionality \
-**Andy:** sort out of connection with home page 
+**Andy:** sort out of connection with home page \
+**Nolan:** Nothing at the moment
