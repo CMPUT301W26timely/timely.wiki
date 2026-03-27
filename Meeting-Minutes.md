@@ -119,10 +119,10 @@
 
 ## Meeting six Mar 24, 2026
 ### 1. What have you done?
-**Karanveer:** Nothing since demo for part 3
+**Karanveer:** Nothing since demo for part 3 \
 
 ### 2. What are you going to do?
-**Karanveer:**
+**Karanveer:** US 03.01.01: Remove Events, US 03.02.01: Remove Profiles, US 01.01.04: Filter Events based on my availability and event capacity, US 01.01.05: Search for events by keyword, US 01.01.06: Keyword search along with filtering \
 
 ### 3. What's blocking you?
-**Karanveer:**
+**Karanveer:** Nothing \
