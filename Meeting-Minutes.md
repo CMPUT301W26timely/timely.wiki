@@ -95,25 +95,34 @@
 **Sawyer:** US 02.04.01 - Upload event poster \
 **Andy:** US 01.02.01 – Provide personal information (name, email, phone), US 01.02.02 – Update profile information, US 01.01.03 – Browse events \
 **Nolan:** Created Screens for US 02.06.03 \
+**Karanveer:** Nothing\
 ### 2. What are you going to do?
 **Sawyer:** US 02.04.02 - Update event poster, US 02.04.01, US 01.06.02 - Sign up for event by QR code, US 01.06.01 - View event details via QR code \
 **Andy:** US 01.04.01 – Notification when chosen (won lottery), US 01.04.02 – Notification when not chosen (lost lottery) \
 **Nolan:** UML Diagram
+**Karanveer:** Work on US 01.01.01: Join waiting list for events, US 01.01.02: Leave waiting list for events, US 01.05.02: Accept invitation to participate, US 01.05.03: Decline invitation to participate \
 ### 3. What's blocking you?
 **Sawyer:** lack of event browsing functionality \
 **Andy:** sort out of connection with home page \
 **Nolan:** Nothing at the moment
+**Karanveer:** Waiting for events to be added\
 
 ## Meeting five Mar 17, 2026
 ### 1. What have you done?
+**Karanveer:** Finished US 01.01.01: Join waiting list for events, US 01.01.02: Leave waiting list for events, US 01.05.02: Accept invitation to participate, US 01.05.03: Decline invitation to participate \
 
 ### 2. What are you going to do?
+**Karanveer:** Distribute work for project part 4 \
 
 ### 3. What's blocking you?
+**Karanveer:** I am out of the city for the next 6 days \
 
 ## Meeting six Mar 24, 2026
 ### 1. What have you done?
+**Karanveer:** Nothing since demo for part 3
 
 ### 2. What are you going to do?
+**Karanveer:**
 
 ### 3. What's blocking you?
+**Karanveer:**
