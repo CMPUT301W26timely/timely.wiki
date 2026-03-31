@@ -141,5 +141,8 @@
 
 ## Meeting seven Mar 31, 2026
 ### 1. What have you done?
+**Sawyer:** US 01.06.02 - Sign up for event by QR code, US 01.06.01 - View event details via QR code \
 ### 2. What are you going to do?
+**Sawyer:** US 03.03.01 - Remove images, US 02.06.05 - Export enrolled list (CSV), US 03.06.01 - Browse images (admin view), US 01.05.05 - Understand lottery selection criteria \
 ### 3. What's blocking you?
+**Sawyer:** might need to restructure the Admin view. \
