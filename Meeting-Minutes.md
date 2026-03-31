@@ -111,24 +111,35 @@
 ### 1. What have you done?
 **Karanveer:** Finished US 01.01.01: Join waiting list for events, US 01.01.02: Leave waiting list for events, US 01.05.02: Accept invitation to participate, US 01.05.03: Decline invitation to participate \
 **Sawyer:** made UML diagram, US 02.04.02 - Update event poster \
+**Nolan:** made UML diagram\
 
 ### 2. What are you going to do?
 **Karanveer:** Distribute work for project part 4 \
 **Sawyer:** assign issues for part 4 \
+**Nolan:** assign issues for part 4 \
 
 ### 3. What's blocking you?
 **Karanveer:** I am out of the city for the next 6 days \
 **Sawyer:** Nothing, just busy with other school work \
+**Nolan:** Nothing
 
 ## Meeting six Mar 24, 2026
 ### 1. What have you done?
 **Karanveer:** Nothing since demo for part 3 \
 **Sawyer:** Nothing \
+**Nolan:** Started Work on a few issues
 
 ### 2. What are you going to do?
 **Karanveer:** US 03.01.01: Remove Events, US 03.02.01: Remove Profiles, US 01.01.04: Filter Events based on my availability and event capacity, US 01.01.05: Search for events by keyword, US 01.01.06: Keyword search along with filtering \
 **Sawyer:** US 03.03.01 - Remove images, US 02.06.05 - Export enrolled list (CSV), US 01.06.02 - Sign up for event by QR code, US 01.06.01 - View event details via QR code, US 03.06.01 - Browse images (admin view), US 01.05.05 - Understand lottery selection criteria \
+**Nolan:** Finish US 02.06.03 \
 
 ### 3. What's blocking you?
 **Karanveer:** Nothing \
 **Sawyer:** Nothing \ 
+**Nolan:** Nothing \
+
+## Meeting seven Mar 31, 2026
+### 1. What have you done?
+### 2. What are you going to do?
+### 3. What's blocking you?
