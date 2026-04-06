@@ -142,7 +142,10 @@
 ## Meeting seven Mar 31, 2026
 ### 1. What have you done?
 **Sawyer:** US 01.06.02 - Sign up for event by QR code, US 01.06.01 - View event details via QR code \
+**Karanveer:** Worked on implementing US 03.01.01: Remove events \
 ### 2. What are you going to do?
 **Sawyer:** US 03.03.01 - Remove images, US 02.06.05 - Export enrolled list (CSV), US 03.06.01 - Browse images (admin view), US 01.05.05 - Understand lottery selection criteria \
+**Karanveer:** Finish US 03.01.01: Remove Events, US 03.02.01: Remove Profiles, US 01.01.04: Filter Events based on my availability and event capacity, US 01.01.05: Search for events by keyword, US 01.01.06: Keyword search along with filtering \
 ### 3. What's blocking you?
 **Sawyer:** might need to restructure the Admin view. \
+**Karanveer:** Nothing \
