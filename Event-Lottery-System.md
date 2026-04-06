@@ -2,7 +2,7 @@
   <img width="250" alt="image -1" src="https://github.com/user-attachments/assets/0d0d4f3d-6477-4887-9845-9e7864fdb950" />
 </p>
 # 🎯 Event Lottery System Application
-
+<small>
 ## 📖 Description
 The Event Lottery System Application is a mobile application designed to allow users to sign up for events at community centres that are popular and tend to fill up quickly. The goal of this system is to ensure fairness and accessibility for all users, including those who may have limitations such as work schedules or disabilities, by removing the need to constantly refresh a webpage to secure a spot.
 
@@ -132,3 +132,4 @@ As an administrator, I want to remove inappropriate comments.
 
 ## 🌟 WOW Factor
 The application may include additional features such as a calendar view of events, an advanced commenting system with replies and reactions, a map displaying nearby events, a carousel-based user interface, personalized recommendations, accessibility enhancements, a messaging system, and downloadable confirmation tickets in PDF format.
+<small>
