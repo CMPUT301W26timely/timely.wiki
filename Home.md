@@ -1,4 +1,4 @@
-## 🎯 Event Lottery System
+# ## 🎯 Event Lottery System
 <p align="center">
   <img width="250" alt="image -1" src="https://github.com/user-attachments/assets/0d0d4f3d-6477-4887-9845-9e7864fdb950" />
 </p>
@@ -141,4 +141,4 @@ The application may include additional features such as:
 - Accessibility enhancements  
 - A messaging system  
 - Downloadable confirmation tickets in PDF format  
-## 👥 Team
+# ## 👥 Team
