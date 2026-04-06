@@ -1,255 +1,134 @@
 <p align="center">
-  <img width="300" alt="image -1" src="https://github.com/user-attachments/assets/0d0d4f3d-6477-4887-9845-9e7864fdb950" />
+  <img width="250" alt="image -1" src="https://github.com/user-attachments/assets/0d0d4f3d-6477-4887-9845-9e7864fdb950" />
 </p>
-# Event Lottery System Application
-You are to design and implement a simple, attractive, and easy-to-use Android application to satisfy the following goals. Your design must be flexible enough to allow developers to extend or migrate it.
-# Description:
-We want a mobile application where people can sign up for events at community centres that are popular and fill up fast. We want to allow people with limitations such as work, disability, etc. to be able to sign up for these events fairly and not have to sit refreshing a webpage until they can get a chance at reserving a spot.
-How? Lottery! If I am running swimming lessons for 20 kids, I will post my event or series of events and I will let everyone join the waiting list for a period of a week. After the week is up, I will ask the system to choose 20 kids to sign up. The system will then notify these kids (or their guardians), if they say no they don’t want swimming lessons, then the system will sample another child to sign up. I can monitor the progress and then get access to the final list of everyone who signs up. If perhaps someone cancels later I can cancel them in the app and a new applicant is drawn.
-Lottery systems are great because you don’t have to be first to get a chance to go to an event, you just have to say you are interested and if you’re lucky you will be offered a chance. This gives people who need the time, the time to sign up properly without a time pressure. Accessibility!
-Features:
-1.	Pooling System:
-o	Organizers can draw from a waiting list of interested event attendees as selected participants.
-2.	QR Code Scanning:
-o	entrants can scan QR promotional code to view details about the event and also join the waiting list
-3.	Firebase Integration:
-o	Utilize Firebase for storing event details, attendee lists, and real-time check-in status updates.
-4.	Multi-User Interaction:
-o	Distinguish between entrants, organizers, and admin with special roles and privileges granted to each actor.
-5.	Image Upload:
-o	Allow event organizers upload event poster image
-6.	Geolocation Verification
-o	Have the option to attach a geolocation requirement to verify where users are joining the waiting list from. This is the location provided by the device.
-Scenario:
-1.	I want to sign my partner up to swim lessons, they need to learn how to swim if they are going to go canoeing with me. I go to the local rec centre, I see they have listed swimming lessons for beginners, I scan the QR code. I see that it is open to register for 2 more days. I click register. 2 days later when it is closed the system samples people, but not me. It notifies me that I wasn’t sampled in the first draw, but there might be a chance if someone declines. Nobody declines. Boo.
-2.	I am running an interpretive dance class where I teach the safety basics of dance (no eye gouging, that kind of stuff). I tell the app that I have classes every monday From 2025-01-01 to 2025-03-01, and that you need to register by 2024-12-15 and registration opens on 2024-12-01. The price is $60 and I can accommodate 60 people. I click publish and now an event is made where people can join the waiting list and they get this basic information. Also a QR code is generated that will lead them to this page.
-3.	I want to sign my partner up to piano lessons, they need to learn how to play if they are going to play piano with me. I go to the app, I go to my local rec centre, I see they have listed piano lessons for beginners, I scan the QR code. I see that it is open to register for 2 more days. I click register. 2 days later when it is closed the system samples people, but not me. It notifies me that I was sample.
-Actors:
-•	Entrant: a person who signs up for an event
-•	Organizer: the entity that runs the event
-•	Administrator: The entity that administers and runs the infrastructure
-Glossary:
-•	QR Code: a scannable code, either a barcode, a QR code, or other code scannable by Zebra crossing libraries or google QR code scanning libraries.
-•	Entrant: someone who declares their interest in signing up for an event by joining the waiting list
-•	Waiting List: a record of entrants that showed interest in a specific event
-•	Sign Up : An action of registering/confirming for an event when successfully selected
-o	You can think of this like accepting an invitation.
-•	Profile : A screen on the application that holds information about an entrant
-•	Choosing: Randomly selecting a number of entrants in the waiting list to be invited to sign up
-•	Event: name, description, a time and place, registration start time and end time, optional promotional poster, organizer, entrants, attendees (accepted).
-User Stories:
-User needs are expressed in the form of partial user stories:
-As a (role), I want (goal).
-These descriptions may change to correct omissions and clarify noticed issues. New requirements will be introduced for the final project part.
-User:
-US 01.01.01 As an entrant, I want to join the waiting list for a specific event
-US 01.01.02 As an entrant, I want to leave the waiting list for a specific event
-US 01.01.03 As an entrant, I want to be able to see a list of events that I can join the waiting list for.
-US 01.01.04 As an entrant, I want to filter events based on my availability and event capacity.
-US 01.01.05 As an entrant, I want to search for events by keyword to find events based on my interests.
-US 01.01.06 As an entrant, I want to use keyword search with filtering to narrow my event search.
-US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app
-US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile
-US 01.02.03 As an entrant, I want to have a history of events I have registered for, whether I was selected or not.
-US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app.
-US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
-US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)
-US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins
-US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up.
-US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event.
-US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event.
-US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event.
-US 01.05.05 As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process.
-US 01.05.06 As an entrant, I want to receive a notification that I’ve been invited to join the waiting list for a private event.
-US 01.05.07 As an entrant, I want to accept or decline an invitation to join the waiting list for a private event.
-US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code.
-US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details.
-US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password.
-US 01.08.01 As an entrant, I want to post a comment on an event.
-US 01.08.02 As an entrant, I want to view comments on an event.
-US 01.09.01 As an entrant, I want to receive a notification if I have been invited to be a co-organizer for an event.
-Organizer:
-US 02.01.01 As an organizer I want to create a new public event and generate a unique promotional QR code that links to the event description and event poster in the app.
-US 02.01.02 As an organizer, I want to create a private event that is not visible on the event listing and does not generate a promotional QR code.
-US 02.01.03 As an organizer, I want to invite specific entrants to a private event’s waiting list by searching via name, phone number and/or email.
-US 02.01.04 As an organizer, I want to set a registration period.
-US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list
-US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from.
-US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event.
-US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list.
-US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants.
-US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants.
-US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.
-•	This is the notification that they "won" the lottery.
-US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event.
-US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.
-US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply.
-US 02.06.02 As an organizer I want to see a list of all the cancelled entrants.
-US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event.
-US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event
-US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format.
-US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list
-US 02.07.02 As an organizer I want to send notifications to all selected entrants
-US 02.07.03 As an organizer I want to send a notification to all cancelled entrants
-US 02.08.01 As an organizer, I want to view and delete entrant comments on my event.
-US 02.08.02 As an organizer, I want to comment on my events.
-US 02.09.01 As an organizer, I want to assign an entrant as a co-organizer for my event, which prevents them from joining the entrant pool for that event.
-Admin:
-US 03.01.01 As an administrator, I want to be able to remove events.
-US 03.02.01 As an administrator, I want to be able to remove profiles.
-US 03.03.01 As an administrator, I want to be able to remove images.
-US 03.04.01 As an administrator, I want to be able to browse events.
-US 03.05.01 As an administrator, I want to be able to browse profiles.
-US 03.06.01 As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary.
-US 03.07.01 As an administrator I want to remove organizers that violate app policy.
-US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers.
-US 03.09.01 As an administrator, I should also be able to be an organizer and/or an entrant with my admin profile.
-US 03.10.01 As an administrator, I want to remove event comments that violate app policy.
-WOW Factor:
-As a bonus 2% to your overall course grade, project teams are able to complete a “wow factor” that differentiates their project from other teams. This is an optional component and you can still receive 100% in the course even if you do not complete this. Some sample ideas of additions to the project are provided below. If you have a different idea than one of the suggestions below then you must approve it with your mentor TA first before working on the feature.
-1.	Calendar view
-o	Be able to view a calendar of all events, and all registered events based on the device’s time zone.
-2.	Commenting system
-o	Can reply to a comment and make comment threads
-o	React to a comment
-3.	Map of all nearby events that an entrant can join the draw pool for
-o	The map events can be filtered out by the event tags
-o	There should be some grouping strategies based on the zoom distance of the map
-4.	Carousel on the main screen to view events
-o	Can add other UI components as well
-5.	Entrant profiles that keeps track of preferences
-o	Catered view of the events the entrant can see based on their stored preferences
-6.	Accessibility mode
-o	Color blind mode
-o	Larger font, larger buttons, etc.
-7.	Messaging system
-o	Real time messaging system where entrants can ask questions or communicate to organizers via direct messages
-8.	Confirmation ticket
-o	After the pool is draw, generate a confirmation ticket that entrants can download as a PDF
+# 🎯 Event Lottery System Application
 
+## 📖 Description
+The Event Lottery System Application is a mobile application designed to allow users to sign up for events at community centres that are popular and tend to fill up quickly. The goal of this system is to ensure fairness and accessibility for all users, including those who may have limitations such as work schedules or disabilities, by removing the need to constantly refresh a webpage to secure a spot.
 
-You are to design and implement a simple, attractive, and easy-to-use Android application to satisfy the following goals. Your design must be flexible enough to allow developers to extend or migrate it.
-**Description:**
-We want a mobile application where people can sign up for events at community centres that are popular and fill up fast. We want to allow people with limitations such as work, disability, etc. to be able to sign up for these events fairly and not have to sit refreshing a webpage until they can get a chance at reserving a spot.
-How? Lottery! If I am running swimming lessons for 20 kids, I will post my event or series of events and I will let everyone join the waiting list for a period of a week. After the week is up, I will ask the system to choose 20 kids to sign up. The system will then notify these kids (or their guardians), if they say no they don’t want swimming lessons, then the system will sample another child to sign up. I can monitor the progress and then get access to the final list of everyone who signs up. If perhaps someone cancels later I can cancel them in the app and a new applicant is drawn.
-Lottery systems are great because you don’t have to be first to get a chance to go to an event, you just have to say you are interested and if you’re lucky you will be offered a chance. This gives people who need the time, the time to sign up properly without a time pressure. Accessibility!
-**Features:**
-1.	Pooling System:
-o	Organizers can draw from a waiting list of interested event attendees as selected participants.
-2.	QR Code Scanning:
-o	entrants can scan QR promotional code to view details about the event and also join the waiting list
-3.	Firebase Integration:
-o	Utilize Firebase for storing event details, attendee lists, and real-time check-in status updates.
-4.	Multi-User Interaction:
-o	Distinguish between entrants, organizers, and admin with special roles and privileges granted to each actor.
-5.	Image Upload:
-o	Allow event organizers upload event poster image
-6.	Geolocation Verification
-o	Have the option to attach a geolocation requirement to verify where users are joining the waiting list from. This is the location provided by the device.
-Scenario:
-1.	I want to sign my partner up to swim lessons, they need to learn how to swim if they are going to go canoeing with me. I go to the local rec centre, I see they have listed swimming lessons for beginners, I scan the QR code. I see that it is open to register for 2 more days. I click register. 2 days later when it is closed the system samples people, but not me. It notifies me that I wasn’t sampled in the first draw, but there might be a chance if someone declines. Nobody declines. Boo.
-2.	I am running an interpretive dance class where I teach the safety basics of dance (no eye gouging, that kind of stuff). I tell the app that I have classes every monday From 2025-01-01 to 2025-03-01, and that you need to register by 2024-12-15 and registration opens on 2024-12-01. The price is $60 and I can accommodate 60 people. I click publish and now an event is made where people can join the waiting list and they get this basic information. Also a QR code is generated that will lead them to this page.
-3.	I want to sign my partner up to piano lessons, they need to learn how to play if they are going to play piano with me. I go to the app, I go to my local rec centre, I see they have listed piano lessons for beginners, I scan the QR code. I see that it is open to register for 2 more days. I click register. 2 days later when it is closed the system samples people, but not me. It notifies me that I was sample.
-Actors:
-•	Entrant: a person who signs up for an event
-•	Organizer: the entity that runs the event
-•	Administrator: The entity that administers and runs the infrastructure
-Glossary:
-•	QR Code: a scannable code, either a barcode, a QR code, or other code scannable by Zebra crossing libraries or google QR code scanning libraries.
-•	Entrant: someone who declares their interest in signing up for an event by joining the waiting list
-•	Waiting List: a record of entrants that showed interest in a specific event
-•	Sign Up : An action of registering/confirming for an event when successfully selected
-o	You can think of this like accepting an invitation.
-•	Profile : A screen on the application that holds information about an entrant
-•	Choosing: Randomly selecting a number of entrants in the waiting list to be invited to sign up
-•	Event: name, description, a time and place, registration start time and end time, optional promotional poster, organizer, entrants, attendees (accepted).
-User Stories:
-User needs are expressed in the form of partial user stories:
-As a (role), I want (goal).
-These descriptions may change to correct omissions and clarify noticed issues. New requirements will be introduced for the final project part.
-User:
-US 01.01.01 As an entrant, I want to join the waiting list for a specific event
-US 01.01.02 As an entrant, I want to leave the waiting list for a specific event
-US 01.01.03 As an entrant, I want to be able to see a list of events that I can join the waiting list for.
-US 01.01.04 As an entrant, I want to filter events based on my availability and event capacity.
-US 01.01.05 As an entrant, I want to search for events by keyword to find events based on my interests.
-US 01.01.06 As an entrant, I want to use keyword search with filtering to narrow my event search.
-US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app
-US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile
-US 01.02.03 As an entrant, I want to have a history of events I have registered for, whether I was selected or not.
-US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app.
-US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
-US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)
-US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins
-US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up.
-US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event.
-US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event.
-US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event.
-US 01.05.05 As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process.
-US 01.05.06 As an entrant, I want to receive a notification that I’ve been invited to join the waiting list for a private event.
-US 01.05.07 As an entrant, I want to accept or decline an invitation to join the waiting list for a private event.
-US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code.
-US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details.
-US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password.
-US 01.08.01 As an entrant, I want to post a comment on an event.
-US 01.08.02 As an entrant, I want to view comments on an event.
-US 01.09.01 As an entrant, I want to receive a notification if I have been invited to be a co-organizer for an event.
-Organizer:
-US 02.01.01 As an organizer I want to create a new public event and generate a unique promotional QR code that links to the event description and event poster in the app.
-US 02.01.02 As an organizer, I want to create a private event that is not visible on the event listing and does not generate a promotional QR code.
-US 02.01.03 As an organizer, I want to invite specific entrants to a private event’s waiting list by searching via name, phone number and/or email.
-US 02.01.04 As an organizer, I want to set a registration period.
-US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list
-US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from.
-US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event.
-US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list.
-US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants.
-US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants.
-US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.
-•	This is the notification that they "won" the lottery.
-US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event.
-US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.
-US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply.
-US 02.06.02 As an organizer I want to see a list of all the cancelled entrants.
-US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event.
-US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event
-US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format.
-US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list
-US 02.07.02 As an organizer I want to send notifications to all selected entrants
-US 02.07.03 As an organizer I want to send a notification to all cancelled entrants
-US 02.08.01 As an organizer, I want to view and delete entrant comments on my event.
-US 02.08.02 As an organizer, I want to comment on my events.
-US 02.09.01 As an organizer, I want to assign an entrant as a co-organizer for my event, which prevents them from joining the entrant pool for that event.
-Admin:
-US 03.01.01 As an administrator, I want to be able to remove events.
-US 03.02.01 As an administrator, I want to be able to remove profiles.
-US 03.03.01 As an administrator, I want to be able to remove images.
-US 03.04.01 As an administrator, I want to be able to browse events.
-US 03.05.01 As an administrator, I want to be able to browse profiles.
-US 03.06.01 As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary.
-US 03.07.01 As an administrator I want to remove organizers that violate app policy.
-US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers.
-US 03.09.01 As an administrator, I should also be able to be an organizer and/or an entrant with my admin profile.
-US 03.10.01 As an administrator, I want to remove event comments that violate app policy.
-**WOW Factor:**
-As a bonus 2% to your overall course grade, project teams are able to complete a “wow factor” that differentiates their project from other teams. This is an optional component and you can still receive 100% in the course even if you do not complete this. Some sample ideas of additions to the project are provided below. If you have a different idea than one of the suggestions below then you must approve it with your mentor TA first before working on the feature.
-1.	Calendar view
-o	Be able to view a calendar of all events, and all registered events based on the device’s time zone.
-2.	Commenting system
-o	Can reply to a comment and make comment threads
-o	React to a comment
-3.	Map of all nearby events that an entrant can join the draw pool for
-o	The map events can be filtered out by the event tags
-o	There should be some grouping strategies based on the zoom distance of the map
-4.	Carousel on the main screen to view events
-o	Can add other UI components as well
-5.	Entrant profiles that keeps track of preferences
-o	Catered view of the events the entrant can see based on their stored preferences
-6.	Accessibility mode
-o	Color blind mode
-o	Larger font, larger buttons, etc.
-7.	Messaging system
-o	Real time messaging system where entrants can ask questions or communicate to organizers via direct messages
-8.	Confirmation ticket
-o	After the pool is draw, generate a confirmation ticket that entrants can download as a PDF
+The system uses a lottery-based approach. For example, if an organizer is hosting swimming lessons for 20 participants, they can open registration for a fixed period, such as one week. During this time, users can join a waiting list. Once the registration period ends, the system randomly selects participants and notifies them. If selected users decline, replacement participants are drawn from the remaining pool. Organizers can monitor progress and manage the final list of attendees.
 
+This approach ensures that all interested users have an equal opportunity to participate, without time pressure, thereby improving accessibility and fairness.
+
+---
+
+## ⚙️ Features
+
+### Pooling System
+The application provides a pooling system that allows organizers to select participants randomly from a waiting list of interested entrants.
+
+### QR Code Scanning
+Entrants can scan a QR code to view event details and join the waiting list directly through the application.
+
+### Firebase Integration
+The system uses Firebase to store event details, manage attendee lists, and provide real-time updates on event participation and check-in status.
+
+### Multi-User Interaction
+The application supports multiple user roles, including entrants, organizers, and administrators, each with specific permissions and functionalities.
+
+### Image Upload
+Organizers are able to upload event poster images to provide visual information and improve user engagement.
+
+### Geolocation Verification
+The system can optionally verify the location of users when they join a waiting list, ensuring that they meet location-based requirements.
+
+---
+
+## 🎭 Scenario
+
+### Scenario 1
+A user wants to sign their partner up for swimming lessons. They visit a local recreation centre and find beginner swimming lessons available. They scan the QR code and see that registration is open for two more days. They join the waiting list. After registration closes, the system performs the lottery, but the user is not selected. They are notified that they were not chosen initially but may still have a chance if someone declines. However, no spots become available.
+
+### Scenario 2
+An organizer creates an interpretive dance class focused on teaching safety basics. The organizer sets the class schedule, registration period, price, and capacity. After publishing the event, it becomes visible to users, and a QR code is generated. Users can then join the waiting list and view event details.
+
+### Scenario 3
+A user wants to sign their partner up for piano lessons. They browse events, scan a QR code, and join the waiting list. After the registration period ends, the system selects participants, and the user is notified that they have been chosen.
+
+---
+
+## 👥 Actors
+
+### Entrant
+An entrant is a user who expresses interest in an event by joining its waiting list.
+
+### Organizer
+An organizer is responsible for creating and managing events, including selecting participants and communicating with entrants.
+
+### Administrator
+An administrator manages the overall system, including removing inappropriate content and overseeing platform activity.
+
+---
+
+## 📚 Glossary
+
+A QR code is a scannable code that can be used to access event details through the application.  
+An entrant is a user who joins a waiting list to express interest in an event.  
+A waiting list is a collection of entrants interested in a specific event.  
+Signing up refers to accepting an invitation to participate in an event after being selected.  
+A profile is a screen that contains a user’s personal information.  
+Choosing refers to the process of randomly selecting entrants from the waiting list.  
+An event includes details such as name, description, time, location, registration period, and participants.
+
+---
+
+## 🧑‍💻 User Stories
+
+### Entrant
+As an entrant, I want to join the waiting list for a specific event.  
+As an entrant, I want to leave the waiting list for a specific event.  
+As an entrant, I want to view a list of available events.  
+As an entrant, I want to filter events based on availability and capacity.  
+As an entrant, I want to search for events using keywords.  
+As an entrant, I want to combine search and filtering to refine results.  
+As an entrant, I want to provide and update my personal information.  
+As an entrant, I want to view my event history.  
+As an entrant, I want to delete my profile if I no longer wish to use the app.  
+As an entrant, I want to receive notifications when I am selected or not selected.  
+As an entrant, I want to opt out of notifications.  
+As an entrant, I want another chance if a selected user declines.  
+As an entrant, I want to accept or decline invitations.  
+As an entrant, I want to view the number of people on the waiting list.  
+As an entrant, I want to understand the lottery selection process.  
+As an entrant, I want to interact with private event invitations.  
+As an entrant, I want to view event details using QR codes.  
+As an entrant, I want to sign up directly from event details.  
+As an entrant, I want to be identified using my device instead of login credentials.  
+As an entrant, I want to comment on events and view other comments.  
+As an entrant, I want to receive co-organizer invitations.
+
+---
+
+### Organizer
+As an organizer, I want to create public and private events.  
+As an organizer, I want to generate QR codes for events.  
+As an organizer, I want to invite specific users to private events.  
+As an organizer, I want to set registration periods.  
+As an organizer, I want to view and manage waiting lists.  
+As an organizer, I want to view entrant locations on a map.  
+As an organizer, I want to enable or disable geolocation requirements.  
+As an organizer, I want to limit the number of entrants.  
+As an organizer, I want to upload and update event posters.  
+As an organizer, I want to notify selected entrants.  
+As an organizer, I want to control the lottery selection size.  
+As an organizer, I want to draw replacement entrants when needed.  
+As an organizer, I want to manage selected, cancelled, and final participant lists.  
+As an organizer, I want to export participant data.  
+As an organizer, I want to send notifications to different groups.  
+As an organizer, I want to manage comments.  
+As an organizer, I want to assign co-organizers.
+
+---
+
+### Administrator
+As an administrator, I want to remove events, profiles, and images.  
+As an administrator, I want to browse events, profiles, and uploaded images.  
+As an administrator, I want to remove organizers who violate policies.  
+As an administrator, I want to review notification logs.  
+As an administrator, I want to act as an organizer or entrant if needed.  
+As an administrator, I want to remove inappropriate comments.
+
+---
+
+## 🌟 WOW Factor
+The application may include additional features such as a calendar view of events, an advanced commenting system with replies and reactions, a map displaying nearby events, a carousel-based user interface, personalized recommendations, accessibility enhancements, a messaging system, and downloadable confirmation tickets in PDF format.
