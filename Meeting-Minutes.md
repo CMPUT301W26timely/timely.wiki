@@ -136,7 +136,7 @@
 
 ### 3. What's blocking you?
 **Karanveer:** Nothing \
-**Sawyer:** Nothing \ 
+**Sawyer:** Nothing \
 **Nolan:** Nothing \
 
 ## Meeting seven Mar 31, 2026
