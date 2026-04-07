@@ -124,14 +124,14 @@
 ### 3. What's blocking you?
 **Karanveer:** I am out of the city for the next 6 days \
 **Sawyer:** Nothing, just busy with other school work \
-**Nolan:** Nothing
+**Nolan:** Nothing \
 **Andy:** Nothing
 
 ## Meeting six Mar 24, 2026
 ### 1. What have you done?
 **Karanveer:** Nothing since demo for part 3 \
 **Sawyer:** Nothing \
-**Nolan:** Started Work on a few issues
+**Nolan:** Started Work on a few issues \
 **Andy:** Working on US 01.02.03 US 01.02.04 
 
 ### 2. What are you going to do?
