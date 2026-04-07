@@ -128,24 +128,31 @@
 **Karanveer:** Nothing since demo for part 3 \
 **Sawyer:** Nothing \
 **Nolan:** Started Work on a few issues
+**Andy:** Working on US 01.02.03 US 01.02.04 
 
 ### 2. What are you going to do?
 **Karanveer:** US 03.01.01: Remove Events, US 03.02.01: Remove Profiles, US 01.01.04: Filter Events based on my availability and event capacity, US 01.01.05: Search for events by keyword, US 01.01.06: Keyword search along with filtering \
 **Sawyer:** US 03.03.01 - Remove images, US 02.06.05 - Export enrolled list (CSV), US 01.06.02 - Sign up for event by QR code, US 01.06.01 - View event details via QR code, US 03.06.01 - Browse images (admin view), US 01.05.05 - Understand lottery selection criteria \
 **Nolan:** Finish US 02.06.03 \
+**Andy:** Finish US 01.02.04 US 01.02.03 
 
 ### 3. What's blocking you?
 **Karanveer:** Nothing \
 **Sawyer:** Nothing \
 **Nolan:** Nothing \
+**Andy:** Nothing \
 
 ## Meeting seven Mar 31, 2026
 ### 1. What have you done?
 **Sawyer:** US 01.06.02 - Sign up for event by QR code, US 01.06.01 - View event details via QR code \
 **Karanveer:** Worked on implementing US 03.01.01: Remove events \
+**Andy:** Worked on implenting US 01.02.03 US 01.02.04 
 ### 2. What are you going to do?
 **Sawyer:** US 03.03.01 - Remove images, US 02.06.05 - Export enrolled list (CSV), US 03.06.01 - Browse images (admin view), US 01.05.05 - Understand lottery selection criteria \
 **Karanveer:** Finish US 03.01.01: Remove Events, US 03.02.01: Remove Profiles, US 01.01.04: Filter Events based on my availability and event capacity, US 01.01.05: Search for events by keyword, US 01.01.06: Keyword search along with filtering \
+**Andy:** Finish US 03.04.01 US 03.05.01, and working on the UI mockup, user stories
+
 ### 3. What's blocking you?
 **Sawyer:** might need to restructure the Admin view. \
 **Karanveer:** Nothing \
+**Andy:** Nothing \
