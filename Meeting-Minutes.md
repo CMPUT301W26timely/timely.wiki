@@ -112,16 +112,20 @@
 **Karanveer:** Finished US 01.01.01: Join waiting list for events, US 01.01.02: Leave waiting list for events, US 01.05.02: Accept invitation to participate, US 01.05.03: Decline invitation to participate \
 **Sawyer:** made UML diagram, US 02.04.02 - Update event poster \
 **Nolan:** made UML diagram\
+**Andy:** completed Unit testing\
+
 
 ### 2. What are you going to do?
 **Karanveer:** Distribute work for project part 4 \
 **Sawyer:** assign issues for part 4 \
 **Nolan:** assign issues for part 4 \
+**Andy:** assign issues for part 4 \
 
 ### 3. What's blocking you?
 **Karanveer:** I am out of the city for the next 6 days \
 **Sawyer:** Nothing, just busy with other school work \
 **Nolan:** Nothing
+**Andy:** Nothing
 
 ## Meeting six Mar 24, 2026
 ### 1. What have you done?
