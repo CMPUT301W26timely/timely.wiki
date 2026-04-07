@@ -157,7 +157,7 @@
 **Sawyer:** US 03.03.01 - Remove images, US 02.06.05 - Export enrolled list (CSV), US 03.06.01 - Browse images (admin view), US 01.05.05 - Understand lottery selection criteria \
 **Karanveer:** Finish US 03.01.01: Remove Events, US 03.02.01: Remove Profiles, US 01.01.04: Filter Events based on my availability and event capacity, US 01.01.05: Search for events by keyword, US 01.01.06: Keyword search along with filtering \
 **Andy:** Finish US 03.04.01 US 03.05.01, and working on the UI mockup, user stories \
-**Nolan:** Finish US 02.05.03 and other stories
+**Nolan:** Finish US 02.05.03 and other stories + UML
 
 ### 3. What's blocking you?
 **Sawyer:** might need to restructure the Admin view. \
